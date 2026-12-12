@@ -1,0 +1,92 @@
+{
+    "type": "FeatureCollection",
+    "features": [
+        {
+            "type": "Feature",
+            "properties": {
+                "nombre": "Zona Bariloche",
+                "tipo": "zona"
+            },
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            -71.6,
+                            -41.3
+                        ],
+                        [
+                            -71.0,
+                            -41.3
+                        ],
+                        [
+                            -71.0,
+                            -40.9
+                        ],
+                        [
+                            -71.6,
+                            -40.9
+                        ],
+                        [
+                            -71.6,
+                            -41.3
+                        ]
+                    ]
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "id": "INVAP",
+                "tipo": "place"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [ -71.243056, -41.123611]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "id": "DRON-1",
+                "tipo": "dron"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -71.30,
+                    -41.13
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "id": "VEH-7",
+                "tipo": "vehiculo"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -71.15,
+                    -41.05
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "id": "MET-BRC",
+                "tipo": "sensor"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -71.16,
+                    -41.15
+                ]
+            }
+        }
+    ]
+}
